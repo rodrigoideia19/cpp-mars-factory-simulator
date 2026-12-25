@@ -1,0 +1,21 @@
+# IDE / CLion
+.idea/
+.vscode/
+*.iml
+
+# CMake / Build directories
+cmake-build-*/
+build/
+out/
+
+# Compiled binaries and object files
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# OS files
+.DS_Store
+Thumbs.db
